@@ -1,0 +1,169 @@
+/* Full screen container */
+.page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: rgb(212, 203, 212);
+  /* background: url('/public/images/main-17.png') no-repeat center center;
+  background-size: cover;  */
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Main card wrapper (split layout) */
+.login-box-overlay {
+  display: flex;
+  width: 900px;
+  height: 600px;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+}
+
+/* Left side (form) */
+.login-box {
+  flex: 1;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #333;
+}
+
+.login-box h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #6a5acd; /* purple accent */
+}
+
+/* Role radio buttons */
+.role-select {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* Input groups */
+.input-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 15px;
+  background: #fafafa;
+}
+
+.input-group span {
+  margin-right: 8px;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  flex: 1;
+  background: transparent;
+  /* font-size: 15px; */
+}
+
+/* Error message */
+.error {
+  color: red;
+  margin: 8px 0;
+  font-size: 13px;
+}
+
+/* Continue button */
+.continue-btn {
+  width: 100%;
+  padding: 12px;
+  background: #7e70d7;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.continue-btn:hover {
+  background: #5848c2;
+}
+
+/* OR text */
+.or-text {
+  text-align: center;
+  margin: 20px 0;
+  color: #aaa;
+  font-size: 14px;
+  position: relative;
+}
+
+.or-text::before,
+.or-text::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 40%;
+  height: 1px;
+  background: #ddd;
+}
+
+.or-text::before { left: 0; }
+.or-text::after { right: 0; }
+
+/* Social login buttons */
+.social-login {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.circle-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  background: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.circle-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Register link */
+.register-text {
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Right side (image) */
+.login-box-overlay::after {
+  content: "";
+  flex: 1;
+  background: url('/public/images/login.png') no-repeat left center;
+  
+}
+
+.role-select label {
+  display: flex;
+  font-size: 15px;
+  font-weight: bold;
+  align-items: center; /* keep button + text aligned */
+  gap: 8px; /* space between radio button and text */
+}
+
+.role-select {
+  display: flex;
+  gap: 20px; /* space between the two options */
+}
